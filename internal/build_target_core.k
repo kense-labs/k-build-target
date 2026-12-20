@@ -1,4 +1,4 @@
-namespace core;
+namespace build_target_core;
 
 import std;
 

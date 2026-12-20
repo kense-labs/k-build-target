@@ -1,7 +1,7 @@
 namespace build_target;
 
 import std;
-import .internal.core;
+import .internal.build_target_core;
 
 struct TargetTriple {
     ok:       bool = false,
@@ -31,8 +31,8 @@ fn parse_target(triple: const u8[:]) -> TargetTriple {
     if d1 <= 0 || d2 <= d1 + 1 || d2 >= triple.len - 1 {
         return TargetTriple { ok: false, rc: 1, .. };
     }
-    let arch_id = core::classify_arch(triple[0..d1]);
-    let os_id = core::classify_os(triple[(d2 + 1)..triple.len]);
+    let arch_id = build_target_core::classify_arch(triple[0..d1]);
+    let os_id = build_target_core::classify_os(triple[(d2 + 1)..triple.len]);
     if arch_id == 0 || os_id == 0 {
         return TargetTriple { ok: false, rc: 2, .. };
     }
