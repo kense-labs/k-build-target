@@ -1,0 +1,8 @@
+{
+  "scope": "目标平台三元组（arch-vendor-os）解析器，识别已知架构（x86_64/aarch64/wasm32）与操作系统（linux/darwin/windows/wasi），拒绝未知目标。",
+  "domain": "架构与系统组合共 24 组目标三元组解析验证。",
+  "mutant": [
+    "    if arch_id == 0 || os_id == 0 {",
+    "    if arch_id == 0 && os_id == 0 {"
+  ]
+}
