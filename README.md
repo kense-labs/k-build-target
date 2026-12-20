@@ -1,6 +1,6 @@
 # k-build-target
 
-K0891 · 目标平台三元组 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0891 · 目标平台三元组 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 目标平台三元组（arch-vendor-os）解析器，识别已知架构（x86_64/aarch64/wasm32）与操作系统（linux/darwin/windows/wasi），拒绝未知目标。
 
@@ -11,7 +11,7 @@ K0891 · 目标平台三元组 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_target;`：
 
 ```sh
-k add kense-labs/k-build-target --version "^0.1.0"
+k add kense-labs/k-build-target --version "^0.1.1"
 k lock
 k audit
 ```
