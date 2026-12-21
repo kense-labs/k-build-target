@@ -11,14 +11,14 @@ struct TargetTriple {
     ptr_bits: i64  = 0,
 }
 
-fn target_diagnostic(rc: i64) -> const u8[:] {
+inline fn target_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "malformed_target_triple"; }
     if rc == 2 { return "unsupported_arch_or_os"; }
     return "unknown_error";
 }
 
-fn parse_target(triple: const u8[:]) -> TargetTriple {
+inline fn parse_target(triple: const u8[:]) -> TargetTriple {
     var d1: i64 = -1;
     var d2: i64 = -1;
     for i in 0..triple.len {
