@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `87144a9010f8b60e68daf57b8072d891050a2ca9`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `8f764bab1bfdd75c62f421c13a42230e4d4e0841`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为目标平台三元组（arch-vendor-os）解析器，识别已知架构（x86_64/aarch64/wasm32）与操作系统（linux/darwin/windows/wasi），拒绝未知目标。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 9 个，为假的有 7 个。
 - 输入边界为架构与系统组合共 24 组目标三元组解析验证。
